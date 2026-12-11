@@ -18,7 +18,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: npm ci --strict-peer-deps
+      - run: npm ci --strict-peer-deps
+        working-directory: example
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
