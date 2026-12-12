@@ -210,7 +210,7 @@
     "@babel/core": "^7.29.7",
     "@react-native/babel-preset": "0.76.9",
     "@react-native/metro-config": "0.76.9",
-    "@testing-library/react-native": "^13.3.3",
+    "@testing-library/react-native": "^14.1.1",
     "@types/jest": "^29.5.14",
     "@types/react": "^18.3.31",
     "@types/react-test-renderer": "^18.3.1",
